@@ -1,0 +1,12 @@
+# Build output
+*.exe
+*.pdb
+tests/bin/
+
+# Local logs and settings
+TidyUp-log.txt
+TidyUp-settings.txt
+*.log
+
+.env
+.env.*
